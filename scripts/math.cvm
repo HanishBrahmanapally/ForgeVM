@@ -1,0 +1,6 @@
+print(10 + 20);
+print(50 - 15);
+print(6 * 7);
+print(100 / 5);
+print(-12 + -8);
+print(-20 + 5);
