@@ -1,0 +1,12 @@
+# Compiled executables
+cvmpp
+cvmpp.exe
+forgevm
+forgevm.exe
+a.out
+*.exe
+
+# Object and build files
+*.o
+*.obj
+build/
